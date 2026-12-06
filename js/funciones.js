@@ -2,7 +2,7 @@ const formLogin = document.getElementById("formLogin");
 
 if (formLogin) {
   formLogin.addEventListener("submit", function (evento) {
-    evento.preventDefault(); // evita que la página se recargue
+    evento.preventDefault();
 
     const usuario = document.getElementById("usuarioLogin").value.trim();
     const clave = document.getElementById("claveLogin").value;
@@ -20,8 +20,8 @@ if (formLogin) {
     }
 
     if (valido) {
-      sessionStorage.setItem("sesion", usuario); // recordamos que inició sesión
-      window.location.href = "usuarios.html";    // vamos a la página con la tabla
+      sessionStorage.setItem("sesion", usuario); 
+      window.location.href = "usuarios.html";   
     } else {
       mensaje.textContent = "Usuario o contraseña incorrectos.";
     }
@@ -91,5 +91,19 @@ if (formRegistro) {
 
     respuesta.innerHTML = '<div class="alert alert-success">¡Registro exitoso! Ya puedes iniciar sesión.</div>';
     formRegistro.reset();
+  });
+}
+const formContacto = document.getElementById("formContacto");
+
+if (formContacto) {
+  formContacto.addEventListener("submit", function (evento) {
+    evento.preventDefault();
+
+    const nombre = document.getElementById("nombre").value;
+
+    document.getElementById("respuestaContacto").innerHTML =
+      '<div class="alert alert-success">Gracias, ' + nombre + '. Recibimos tu mensaje y te responderemos pronto.</div>';
+
+    formContacto.reset();
   });
 }
