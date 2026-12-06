@@ -1,0 +1,11 @@
+body {
+  font-family: Georgia, serif;
+  background-color: #fdf6e3;
+  color: #333333;
+}
+
+h1 {
+  color: #1f3a5f;
+  text-align: center;
+  padding: 20px;
+}
