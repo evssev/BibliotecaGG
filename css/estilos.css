@@ -1,11 +1,77 @@
+
 body {
   font-family: Georgia, serif;
   background-color: #fdf6e3;
   color: #333333;
 }
 
-h1 {
+h1, h2, h3 {
   color: #1f3a5f;
+}
+
+#titulo-principal {
+  padding: 20px 0;
+  border-bottom: 3px solid #c9a227;
+  display: inline-block;
+}
+
+.fondo-azul {
+  background-color: #1f3a5f;
+}
+
+.diapositiva {
+  height: 350px;
+  color: white;
   text-align: center;
-  padding: 20px;
+  padding-top: 110px;
+}
+
+.diapositiva h2 {
+  color: white;
+}
+
+.diapositiva-1 {
+  background-color: #1f3a5f;
+}
+
+.diapositiva-2 {
+  background-color: #7a3b2e;
+}
+
+.diapositiva-3 {
+  background-color: #2e5e4e;
+}
+
+.btn-principal {
+  background-color: #c9a227;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+}
+
+.btn-principal:hover {
+  background-color: #a88418;
+  color: white;
+}
+
+
+.card {
+  border: 2px solid #1f3a5f;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.formulario {
+  background-color: white;
+  border: 2px solid #1f3a5f;
+  border-radius: 10px;
+}
+
+input:focus {
+  border-color: #c9a227;
 }
